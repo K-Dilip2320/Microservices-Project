@@ -1,7 +1,6 @@
 package com.practice.microservices.currency_conversion_service.controller;
 
 import com.practice.microservices.currency_conversion_service.entity.CurrencyConversion;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -12,7 +11,7 @@ import java.math.BigDecimal;
 import java.util.HashMap;
 
 @RestController
-public class CurrencyConversionController {
+public class CurrencyConversionControllerUsingRestTemplate {
 
 
     @GetMapping("/currency-conversion/from/{from}/to/{to}/quantity/{quantity}")
